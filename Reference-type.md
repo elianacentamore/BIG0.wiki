@@ -1,6 +1,6 @@
 Let's introduce the primitive type:
 primitive type are strings, boolean, integers, null, undefined. The reference type is not a primitive type, they are not defined by the programming languages as in the primitive types. The reference type is defined by the programmer.
-Reference type is object.
+Reference type is object or array.
 
 ```
 var object1 = {value: 10};
